@@ -1,6 +1,6 @@
 {
   "name": "@winai/mde-email",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Render reusable Markdown email templates with MDE and MJML",
   "type": "module",
   "exports": {
@@ -44,5 +44,13 @@
     "handlebars",
     "email-templates",
     "mde"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/winai543/mde-email.git"
+  },
+  "homepage": "https://github.com/winai543/mde-email#readme",
+  "bugs": {
+    "url": "https://github.com/winai543/mde-email/issues"
+  }
 }

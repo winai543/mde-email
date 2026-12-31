@@ -2,6 +2,8 @@
 
 Render reusable Markdown email templates in Node.js. Use Handlebars to bind recipient data, loop through lists, and include shared content. MDE and MJML generate email HTML, and the library also returns a plain-text version. [MDE source](https://github.com/winai543/mde)
 
+[GitHub repository](https://github.com/winai543/mde-email) · [Report an issue](https://github.com/winai543/mde-email/issues)
+
 ## Install
 
 This package uses ES modules. Node.js 24.15 or later is recommended because some dependencies emit engine warnings on Node.js 22.14.
