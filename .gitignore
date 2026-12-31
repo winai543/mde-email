@@ -1,0 +1,4 @@
+node_modules/
+*.tgz
+preview.*
+!examples/preview.js
